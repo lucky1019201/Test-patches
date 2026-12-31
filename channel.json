@@ -1,0 +1,9 @@
+{
+  "schema": 182,
+  "kind": "resource-channel",
+  "sequence": 1,
+  "targets": [
+    "8a21399c0b4ed86d6d46c09cf211ca54986de9d70a18152419767874afe624d9"
+  ],
+  "updates": []
+}

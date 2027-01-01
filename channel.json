@@ -1,15 +1,20 @@
 {
   "schema": 182,
   "kind": "resource-channel",
-  "sequence": 2,
+  "sequence": 3,
   "targets": [
-    "3c62ff0a1c02ba8de219b189238141436abe3131a654119eaf66d10917117eee"
+    "58dc0288b147cb2f036e0e9e21641a2cdce145a754376f0b04f35b2af131c368"
   ],
   "updates": [
     {
       "base": "8a21399c0b4ed86d6d46c09cf211ca54986de9d70a18152419767874afe624d9",
-      "target": "3c62ff0a1c02ba8de219b189238141436abe3131a654119eaf66d10917117eee",
-      "sha256": "e640080a535ab97bda27026e3cd1d661ffd1e98acb9efcceb44ce999163cdcd4"
+      "target": "58dc0288b147cb2f036e0e9e21641a2cdce145a754376f0b04f35b2af131c368",
+      "sha256": "8586ff774a1bc9fff691bbdd349f079fde5d64b576f53488e5f81b7950fad10d"
+    },
+    {
+      "base": "3c62ff0a1c02ba8de219b189238141436abe3131a654119eaf66d10917117eee",
+      "target": "58dc0288b147cb2f036e0e9e21641a2cdce145a754376f0b04f35b2af131c368",
+      "sha256": "adbc78eade3873f4be18b2a7af43a1c42abb1c5d57077ca7e2c7e34dde341dfc"
     }
   ]
 }

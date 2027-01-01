@@ -1,9 +1,15 @@
 {
   "schema": 182,
   "kind": "resource-channel",
-  "sequence": 1,
+  "sequence": 2,
   "targets": [
-    "8a21399c0b4ed86d6d46c09cf211ca54986de9d70a18152419767874afe624d9"
+    "3c62ff0a1c02ba8de219b189238141436abe3131a654119eaf66d10917117eee"
   ],
-  "updates": []
+  "updates": [
+    {
+      "base": "8a21399c0b4ed86d6d46c09cf211ca54986de9d70a18152419767874afe624d9",
+      "target": "3c62ff0a1c02ba8de219b189238141436abe3131a654119eaf66d10917117eee",
+      "sha256": "e640080a535ab97bda27026e3cd1d661ffd1e98acb9efcceb44ce999163cdcd4"
+    }
+  ]
 }

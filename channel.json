@@ -1,20 +1,25 @@
 {
   "schema": 182,
   "kind": "resource-channel",
-  "sequence": 3,
+  "sequence": 4,
   "targets": [
-    "58dc0288b147cb2f036e0e9e21641a2cdce145a754376f0b04f35b2af131c368"
+    "99ed39dd8f004fc8c22e9066679ab1e113dc9a6f9b2695dbb08b9f4f45a7e208"
   ],
   "updates": [
     {
       "base": "8a21399c0b4ed86d6d46c09cf211ca54986de9d70a18152419767874afe624d9",
-      "target": "58dc0288b147cb2f036e0e9e21641a2cdce145a754376f0b04f35b2af131c368",
-      "sha256": "8586ff774a1bc9fff691bbdd349f079fde5d64b576f53488e5f81b7950fad10d"
+      "target": "99ed39dd8f004fc8c22e9066679ab1e113dc9a6f9b2695dbb08b9f4f45a7e208",
+      "sha256": "1f488687db2a0c60f1ebe7b273ef84968e147ecd1527df88222fc36bcc168c34"
     },
     {
       "base": "3c62ff0a1c02ba8de219b189238141436abe3131a654119eaf66d10917117eee",
-      "target": "58dc0288b147cb2f036e0e9e21641a2cdce145a754376f0b04f35b2af131c368",
-      "sha256": "adbc78eade3873f4be18b2a7af43a1c42abb1c5d57077ca7e2c7e34dde341dfc"
+      "target": "99ed39dd8f004fc8c22e9066679ab1e113dc9a6f9b2695dbb08b9f4f45a7e208",
+      "sha256": "9675f2a353b066ae71235974ac898f882553a3b978379c2478ba0c7dc488a91d"
+    },
+    {
+      "base": "58dc0288b147cb2f036e0e9e21641a2cdce145a754376f0b04f35b2af131c368",
+      "target": "99ed39dd8f004fc8c22e9066679ab1e113dc9a6f9b2695dbb08b9f4f45a7e208",
+      "sha256": "3606dcb2ac3253e1ea0346d1b004d573e43039b1fbd8da42098958f02f2e6821"
     }
   ]
 }
